@@ -9,6 +9,7 @@ public class Vehiculo {
 	private double precio;
 	private String color;
 	private boolean disponible;
+	private int kilometraje;
 	
 	
 	public Vehiculo() {
@@ -16,7 +17,7 @@ public class Vehiculo {
 	}
 	
 	public Vehiculo(String placa, String marca, String modelo, int anio, double precio, String color,
-			boolean disponible) {
+			boolean disponible, int kilometraje) {
 		this.placa = placa;
 		this.marca = marca;
 		this.modelo = modelo;
@@ -24,6 +25,7 @@ public class Vehiculo {
 		this.precio = precio;
 		this.color = color;
 		this.disponible = disponible;
+		this.kilometraje = kilometraje;
 	}
 	public String getPlaca() {
 		return placa;
@@ -67,12 +69,22 @@ public class Vehiculo {
 	public void setDisponible(boolean disponible) {
 		this.disponible = disponible;
 	}
+	
+
+	public int getKilometraje() {
+		return kilometraje;
+	}
+
+	public void setKilometraje(int kilometraje) {
+		this.kilometraje = kilometraje;
+	}
 
 	@Override
 	public String toString() {
-		return "Vehiculos [placa=" + placa + ", marca=" + marca + ", modelo=" + modelo + ", anio=" + anio + ", precio="
-				+ precio + ", color=" + color + ", disponible=" + disponible + "]";
+		return "Vehiculo [placa=" + placa + ", marca=" + marca + ", modelo=" + modelo + ", anio=" + anio + ", precio="
+				+ precio + ", color=" + color + ", disponible=" + disponible + ", kilometraje=" + kilometraje + "]";
 	}
+
 	
 	
 	
