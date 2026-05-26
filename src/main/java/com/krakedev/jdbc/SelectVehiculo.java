@@ -47,7 +47,7 @@ public class SelectVehiculo {
 				System.out.println();
 			}
 		}catch (Exception e){
-			log.error("Error al traer datos:", e.getMessage());
+			log.error("Error al traer datos de Vehiculos:", e.getMessage());
 			e.printStackTrace();
 		}finally {
 			try {

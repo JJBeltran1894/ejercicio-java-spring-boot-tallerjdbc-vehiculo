@@ -24,7 +24,7 @@ public class DeleteVehiculo {
 			ps = con.prepareStatement(sql);
 			ps.setString(1, "PCB-2568");
 			int filas = ps.executeUpdate();
-			log.info("Filas eliminadas: " + filas);
+			log.info("Vehiculos eliminadoss: " + filas);
 
 		} catch (SQLException e) {
 			log.error("Error al eliminar:", e.getMessage());

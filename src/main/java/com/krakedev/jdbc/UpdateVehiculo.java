@@ -33,7 +33,7 @@ public class UpdateVehiculo {
 			ps.setString(7,"PCB-2568");
 	
 			int filas = ps.executeUpdate();
-			log.info("Filas modificadas: " + filas);
+			log.info("Vehiculos modificados: " + filas);
 		}catch(	Exception e){
 			log.error("Error al actualizar los datos:", e.getMessage());
 		}finally{

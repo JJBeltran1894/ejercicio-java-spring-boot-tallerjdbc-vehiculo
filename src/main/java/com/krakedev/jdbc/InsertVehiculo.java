@@ -33,7 +33,7 @@ public class InsertVehiculo {
 			
 			
 			int filas = ps.executeUpdate();
-			log.info("Fila insertadas: "+filas);
+			log.info("Vehiculos insertados: "+filas);
 		} catch (SQLException e) {
 			log.error("Error de conexión: "+ e.getMessage());
 		} finally {
