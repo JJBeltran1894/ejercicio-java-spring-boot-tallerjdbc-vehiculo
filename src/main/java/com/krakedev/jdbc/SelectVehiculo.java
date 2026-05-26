@@ -35,6 +35,7 @@ public class SelectVehiculo {
 				double precio = rs.getDouble("precio");
 				String color = rs.getString("color");
 				boolean disponible = rs.getBoolean("disponible");
+				int kilometraje = rs.getInt("kilometraje");
 				
 				log.info("\nVEHICULO \n Placa: "+placa
 						+"\n Marca: "+marca
@@ -43,6 +44,7 @@ public class SelectVehiculo {
 						+"\n Precio: $"+precio
 						+"\n Color: "+color
 						+"\n Disponible: "+disponible
+						+"\n Kilometraje: "+kilometraje
 						+"\n- - -");
 				System.out.println();
 			}

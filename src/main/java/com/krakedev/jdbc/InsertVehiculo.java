@@ -16,21 +16,21 @@ public class InsertVehiculo {
 		Connection con = null;
 		PreparedStatement ps;
 		String sql = """
-				INSERT INTO vehiculos(placa, marca, modelo, anio, precio, color, disponible)
-				VALUES (?,?,?,?,?,?,?)
+				INSERT INTO vehiculos(placa, marca, modelo, anio, precio, color, disponible, kilometraje)
+				VALUES (?,?,?,?,?,?,?,?)
 				""";
 		
 		try {
 			con = Conexion.getConnection();
 			ps = con.prepareStatement(sql);
-			ps.setString(1,"PCB-2569");
-			ps.setString(2,"SUZUKI");
-			ps.setString(3,"SWIFT");
-			ps.setInt(4,2026);
-			ps.setDouble(5,18590.00);
-			ps.setString(6,"NEGRO");
+			ps.setString(1,"PCB-2588");
+			ps.setString(2,"FIAT");
+			ps.setString(3,"UNO");
+			ps.setInt(4,1997);
+			ps.setDouble(5,1550.00);
+			ps.setString(6,"BLANCO");
 			ps.setBoolean(7,true);
-			
+			ps.setInt(8,123187);
 			
 			int filas = ps.executeUpdate();
 			log.info("Vehiculos insertados: "+filas);

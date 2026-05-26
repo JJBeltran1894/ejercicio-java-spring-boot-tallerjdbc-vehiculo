@@ -22,7 +22,7 @@ public class DeleteVehiculo {
 					WHERE placa =?
 					""";
 			ps = con.prepareStatement(sql);
-			ps.setString(1, "PCB-2568");
+			ps.setString(1, "PCB-2588");
 			int filas = ps.executeUpdate();
 			log.info("Vehiculos eliminadoss: " + filas);
 

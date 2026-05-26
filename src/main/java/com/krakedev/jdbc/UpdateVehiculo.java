@@ -19,18 +19,19 @@ public class UpdateVehiculo {
 		try{
 			con = Conexion.getConnection();
 			String sql = """
-				UPDATE vehiculos SET marca=?, modelo=?, anio=?, precio=?, color=?, disponible=?
+				UPDATE vehiculos SET marca=?, modelo=?, anio=?, precio=?, color=?, disponible=?, kilometraje=?
 				WHERE placa=?
 				""";
 			ps = con.prepareStatement(sql);
 
 			ps.setString(1,"CHEVROLET");
-			ps.setString(2,"CAVALIER");
-			ps.setInt(3,2024);
-			ps.setDouble(4,18889.99);
-			ps.setString(5,"ROJO");
+			ps.setString(2,"SAIL");
+			ps.setInt(3,2019);
+			ps.setDouble(4,14889.99);
+			ps.setString(5,"AMARILO");
 			ps.setBoolean(6,true);
-			ps.setString(7,"PCB-2568");
+			ps.setInt(7,98572);
+			ps.setString(8,"PCB-2568");
 	
 			int filas = ps.executeUpdate();
 			log.info("Vehiculos modificados: " + filas);
