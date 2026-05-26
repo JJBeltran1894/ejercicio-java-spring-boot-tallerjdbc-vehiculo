@@ -40,7 +40,8 @@ public class InsertVehiculo {
 			return filas>0 ? true : false;
 		} catch (SQLException e) {
 			log.error("Error de conexión: "+ e.getMessage());
-			throw new RuntimeException("Error al insertar vehiculo");
+			//throw new RuntimeException("Error al insertar vehiculo");
+			return false;
 		} finally {
 			try {
 				con.close();

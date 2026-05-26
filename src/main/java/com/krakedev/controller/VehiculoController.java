@@ -2,8 +2,6 @@ package com.krakedev.controller;
 
 import java.util.ArrayList;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
@@ -14,14 +12,13 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.krakedev.entidades.Vehiculo;
-import com.krakedev.jdbc.SelectVehiculo;
 import com.krakedev.services.VehiculoService;
 
 @RestController
 @RequestMapping("/vehiculos")
 public class VehiculoController {
 	
-	private static final Logger log = LogManager.getLogger(VehiculoController.class);
+
 	private VehiculoService servicio;
 	
 	public VehiculoController(VehiculoService servicio ) {

@@ -1,4 +1,4 @@
-package com.krakedev.tallerjdbc;
+package com.krakedev;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
