@@ -23,12 +23,12 @@ public class InsertVehiculo {
 		try {
 			con = Conexion.getConnection();
 			ps = con.prepareStatement(sql);
-			ps.setString(1,"PCB-2568");
-			ps.setString(2,"CHEVROLET");
-			ps.setString(3,"ONIX");
-			ps.setInt(4,2025);
-			ps.setDouble(5,16749.99);
-			ps.setString(6,"PLATEADO");
+			ps.setString(1,"PCB-2569");
+			ps.setString(2,"SUZUKI");
+			ps.setString(3,"SWIFT");
+			ps.setInt(4,2026);
+			ps.setDouble(5,18590.00);
+			ps.setString(6,"NEGRO");
 			ps.setBoolean(7,true);
 			
 			
