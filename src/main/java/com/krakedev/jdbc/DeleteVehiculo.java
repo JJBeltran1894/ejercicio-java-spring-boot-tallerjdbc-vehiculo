@@ -11,7 +11,7 @@ public class DeleteVehiculo {
 	
 	private static final Logger log = LogManager.getLogger(DeleteVehiculo.class);
 	
-	public static void main(String[] args) {
+	public static boolean eliminar(String placa) {
 		Connection con = null;
 		PreparedStatement ps = null;
 
@@ -22,13 +22,15 @@ public class DeleteVehiculo {
 					WHERE placa =?
 					""";
 			ps = con.prepareStatement(sql);
-			ps.setString(1, "PCB-2588");
+			ps.setString(1, placa);
 			int filas = ps.executeUpdate();
 			log.info("Vehiculos eliminadoss: " + filas);
-
+			return filas>0 ? true : false; 
 		} catch (SQLException e) {
 			log.error("Error al eliminar:", e.getMessage());
 			e.printStackTrace();
+			throw new RuntimeException("Error al eliminar vehiculo");
+			
 		} finally {
 			try {
 				con.close();
@@ -37,6 +39,9 @@ public class DeleteVehiculo {
 			}
 		}
 
+	}
+	public static void main(String[] args) {
+		eliminar("PCB-5255");
 	}
 
 }
